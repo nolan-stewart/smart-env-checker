@@ -1,0 +1,12 @@
+# nolan-stewart local ignores (167197)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.coverage
+coverage.xml
